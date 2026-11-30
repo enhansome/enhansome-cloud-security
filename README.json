@@ -18,10 +18,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T13:09:17Z",
-                "open_issues": 477,
+                "open_issues": 484,
                 "owner": "prowler-cloud",
                 "repo": "prowler",
-                "stars": 15345,
+                "stars": 15347,
                 "topics": [
                   "aws",
                   "azure",
@@ -59,11 +59,11 @@
                 "id": 224386599,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-25T07:40:15Z",
-                "open_issues": 287,
+                "last_commit": "2026-11-29T15:06:38Z",
+                "open_issues": 298,
                 "owner": "bridgecrewio",
                 "repo": "checkov",
-                "stars": 9181,
+                "stars": 9183,
                 "topics": [
                   "aws",
                   "aws-security",
@@ -98,7 +98,7 @@
                 "open_issues": 2,
                 "owner": "99designs",
                 "repo": "aws-vault",
-                "stars": 8993,
+                "stars": 8992,
                 "topics": [
                   "aws",
                   "aws-vault",
@@ -128,7 +128,7 @@
                 "open_issues": 4,
                 "owner": "turbot",
                 "repo": "steampipe",
-                "stars": 8024,
+                "stars": 8023,
                 "topics": [
                   "aws",
                   "azure",
@@ -170,7 +170,7 @@
                 "open_issues": 298,
                 "owner": "nccgroup",
                 "repo": "ScoutSuite",
-                "stars": 7889,
+                "stars": 7890,
                 "topics": [
                   "auditing",
                   "aws",
@@ -198,7 +198,7 @@
                 "open_issues": 18,
                 "owner": "aquasecurity",
                 "repo": "tfsec",
-                "stars": 7056,
+                "stars": 7055,
                 "topics": [
                   "aws",
                   "azure",
@@ -304,10 +304,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-25T18:10:10Z",
-                "open_issues": 1757,
+                "open_issues": 1759,
                 "owner": "cloud-custodian",
                 "repo": "cloud-custodian",
-                "stars": 6119,
+                "stars": 6121,
                 "topics": [
                   "aws",
                   "azure",
@@ -343,7 +343,7 @@
                 "open_issues": 39,
                 "owner": "RhinoSecurityLabs",
                 "repo": "pacu",
-                "stars": 5403,
+                "stars": 5404,
                 "topics": [
                   "aws",
                   "aws-security",
@@ -453,7 +453,7 @@
                 "open_issues": 84,
                 "owner": "Netflix",
                 "repo": "security_monkey",
-                "stars": 4363,
+                "stars": 4362,
                 "topics": [
                   "aws",
                   "aws-ec2",
@@ -544,10 +544,10 @@
                 "language": "Open Policy Agent",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T19:05:46Z",
-                "open_issues": 345,
+                "open_issues": 346,
                 "owner": "Checkmarx",
                 "repo": "kics",
-                "stars": 2753,
+                "stars": 2754,
                 "topics": [
                   "appsec",
                   "cloudnative",
@@ -1003,7 +1003,7 @@
                 "open_issues": 2,
                 "owner": "BishopFox",
                 "repo": "smogcloud",
-                "stars": 352,
+                "stars": 353,
                 "topics": [
                   "amazonaws",
                   "api-documentation",
@@ -1234,7 +1234,7 @@
                 "open_issues": 59,
                 "owner": "falcosecurity",
                 "repo": "falco",
-                "stars": 9626,
+                "stars": 9628,
                 "topics": [
                   "cloud-native",
                   "cncf",
@@ -1458,7 +1458,7 @@
                 "open_issues": 7,
                 "owner": "RhinoSecurityLabs",
                 "repo": "GCPBucketBrute",
-                "stars": 575,
+                "stars": 576,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:06:25.391Z"
@@ -1676,7 +1676,7 @@
                 "open_issues": 18,
                 "owner": "RhinoSecurityLabs",
                 "repo": "cloudgoat",
-                "stars": 3804,
+                "stars": 3806,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:06:25.391Z"
@@ -2004,7 +2004,7 @@
                 "open_issues": 5,
                 "owner": "NetSPI",
                 "repo": "MicroBurst",
-                "stars": 2474,
+                "stars": 2475,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:06:25.391Z"
@@ -2114,7 +2114,7 @@
                 "open_issues": 1,
                 "owner": "appsecco",
                 "repo": "breaking-and-pwning-apps-and-servers-aws-azure-training",
-                "stars": 952,
+                "stars": 953,
                 "topics": [
                   "application-security",
                   "aws-security",
@@ -2158,7 +2158,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T03:01:53.778Z",
+    "last_updated": "2026-11-30T03:25:16.826Z",
     "original_repository_info": {
       "archived": false,
       "description": "🛡️ Awesome Cloud Security Resources ⚔️",
@@ -2167,7 +2167,7 @@
       "language": null,
       "license": null,
       "last_commit": "2026-03-17T02:09:12Z",
-      "open_issues": 30,
+      "open_issues": 31,
       "owner": "4ndersonLin",
       "repo": "awesome-cloud-security",
       "stars": 2530,
